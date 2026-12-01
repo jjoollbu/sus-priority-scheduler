@@ -35,8 +35,9 @@ pytest
 ruff check .
 ruff format --check .
 
-# 5. Demonstração em terminal dos cenários T1 (sem aging) e T2 (com aging)
-python script/demo_starvatio.py
+# 5. Demonstrações em terminal
+python scripts/demo_starvation.py   # cenários T1 (sem aging) e T2 (com aging)
+python scripts/demo_plantao.py      # plantão de 24 h, com e sem aging lado a lado
 ```
 
 O banco é criado automaticamente em `dados/triagem.db` (fora do Git). O
@@ -58,7 +59,7 @@ auditoria* da tela e executado num banco vazio criado por `sql/schema.sql`.
 ```text
 app/main.py              tela Streamlit do plantão
 docs/                    regras de negócio, arquitetura/UML, wireframe, boas práticas
-script/demo_starvatio.py demo de terminal T1/T2
+scripts/                 demo_starvation.py (T1/T2) e demo_plantao.py (plantão com consulta sorteada)
 sql/schema.sql           estrutura do banco (somente DDL)
 src/triagem/
   config.py              SLAs, K, piso, duração da consulta, caminhos

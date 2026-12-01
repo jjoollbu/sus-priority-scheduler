@@ -27,11 +27,14 @@ sus-priority-scheduler/
 │   └── main.py                     # streamlit run app/main.py
 ├── docs/
 │   ├── BOAS_PRATICAS.md
+│   ├── ORDEM_IMPLEMENTACAO.md
+│   ├── REFERENCIA_MARCO1.md
 │   ├── arquitetura_e_uml.md
 │   ├── regras_de_negocio.md
 │   └── wireframe.md
-├── script/
-│   └── demo_starvatio.py           # demo de terminal T1/T2
+├── scripts/
+│   ├── demo_plantao.py             # plantão com e sem aging lado a lado
+│   └── demo_starvation.py          # demo de terminal T1/T2
 ├── sql/
 │   └── schema.sql                  # somente DDL (estrutura)
 ├── src/triagem/
